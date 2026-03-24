@@ -1,6 +1,6 @@
-# Repository Friction Patterns
+# Anti-Agent Engineering
 
-A documentation-only open project for studying how software repositories can be structured to impose higher maintenance cost on autonomous coding agents, while remaining interpretable to human maintainers.
+A documentation-only open project for studying how software repositories can be structured to impose higher execution cost and cognitive overhead on autonomous coding agents, while remaining interpretable to human maintainers.
 
 > This repository is a research and documentation project.
 > It is not malware, not a sabotage toolkit, not an exploit framework, and not an operational product for compromising third-party systems.
@@ -23,9 +23,9 @@ It contains **no code**, **no binaries**, **no scripts**, and **no executable ar
 
 ## What this project is
 
-Repository Friction Patterns is a public documentation project for discussing:
+Anti-Agent Engineering is a public documentation project for discussing:
 
-- repository-level friction for coding agents
+- repository-level anti-agent design for coding agents
 - agent-visible instruction layering
 - validation path complexity
 - cross-file workflow confirmation requirements
@@ -75,7 +75,7 @@ This repository does **not** contain:
 This repository covers:
 
 - conceptual anti-agent repository design
-- documentation-based friction patterns
+- documentation-based anti-agent patterns
 - repository structure patterns
 - measurement and evaluation methods
 - disclosure and ethics considerations
@@ -94,12 +94,12 @@ This repository does **not** cover:
 
 ---
 
-## Why "friction"?
+## Why "anti-agent"?
 
-The word **friction** is used deliberately.
+The term **anti-agent** is used deliberately to describe defensive design against autonomous tool characteristics.
 
 The purpose of this project is not to claim that repositories can completely defeat advanced coding agents.
-Instead, the project studies whether repository design choices can introduce **measurable overhead** for automated tools, such as:
+Instead, the project studies whether repository design choices can introduce **measurable resistance** for automated tools, such as:
 
 - more file reads
 - more build/test retries
@@ -113,14 +113,14 @@ The relevant research question is not:
 
 A better research question is:
 
-> "Which repository patterns reliably increase agent maintenance cost without causing proportional harm to human maintainability?"
+> "Which repository patterns reliably increase agent execution cost without causing proportional harm to human maintainability?"
 
 ---
 
 ## Repository contents
 
 - `DISCLAIMER.md` — safety, legal, and ethics clarifications
-- `PATTERNS.md` — catalog of non-executable repository friction patterns
+- `PATTERNS.md` — catalog of non-executable repository anti-agent patterns
 - `EVALUATION.md` — suggested methodology for evaluating human-versus-agent maintenance cost
 - `LICENSE` — project license
 
@@ -153,7 +153,7 @@ Appropriate uses include:
 Inappropriate uses include:
 
 - sabotaging real third-party projects
-- deploying undocumented friction into active collaborative environments
+- deploying undocumented anti-agent design into active collaborative environments
 - misleading contributors without disclosure
 - publishing harmful artifacts disguised as documentation
 - interfering with developer tools or CI systems
@@ -179,7 +179,7 @@ If you build on this repository, please preserve attribution and license terms.
 
 Suggested citation format:
 
-> Repository Friction Patterns. Documentation-only open project on repository design patterns for studying maintenance asymmetry between human developers and autonomous coding agents.
+> Anti-Agent Engineering. Documentation-only open project on repository design patterns for studying maintenance asymmetry between human developers and autonomous coding agents.
 
 ---
 

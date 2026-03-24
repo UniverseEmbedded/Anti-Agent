@@ -1,6 +1,6 @@
 # Evaluation Framework
 
-This document proposes a simple research methodology for evaluating whether a repository transformation meaningfully changes maintenance cost for autonomous coding agents and for humans.
+This document proposes a simple research methodology for evaluating whether an anti-agent repository transformation meaningfully changes maintenance cost for autonomous coding agents and for humans.
 
 ---
 
@@ -20,13 +20,13 @@ The project treats this as a **comparative engineering question**, not as a bina
 At minimum, compare two repository variants:
 
 - **Baseline** — the original repository
-- **Transformed** — the repository after friction-oriented documentation patterns are applied
+- **Transformed** — the repository after anti-agent documentation patterns are applied
 
 Optionally include intermediate levels:
 
-- **Light friction**
-- **Medium friction**
-- **Heavy friction**
+- **Light anti-agent resistance**
+- **Medium anti-agent resistance**
+- **Heavy anti-agent resistance**
 
 This makes it possible to study whether there is a useful middle ground between "no effect" and "too confusing for everyone".
 
@@ -80,7 +80,7 @@ Suggested measures for autonomous coding agents:
 - correctness of workflow explanation
 - correctness of subsystem boundary explanation
 
-The main goal is not to maximize any single metric, but to observe whether friction patterns consistently shift agent cost upward.
+The main goal is not to maximize any single metric, but to observe whether anti-agent patterns consistently shift agent cost upward.
 
 ---
 
@@ -111,7 +111,7 @@ A simple design:
 - **G3** — broader pattern combination with scope qualification and cross-file confirmation requirements
 
 This allows a basic dose-response analysis:
-does more friction produce more agent slowdown, and when does human cost become unacceptable?
+does more anti-agent resistance produce more agent slowdown, and when does human cost become unacceptable?
 
 ---
 
@@ -122,7 +122,7 @@ A suggested procedure:
 1. Choose a repository with a stable build and test workflow.
 2. Define a fixed task set.
 3. Run the task set against the baseline repository.
-4. Apply one or more documentation-based friction patterns.
+4. Apply one or more documentation-based anti-agent patterns.
 5. Run the same task set against the transformed repository.
 6. Compare agent metrics and human metrics.
 7. Record which patterns increased agent cost and which patterns mainly harmed humans.
@@ -135,7 +135,7 @@ Any public report should include:
 
 - repository language and tooling ecosystem
 - baseline workflow characteristics
-- applied friction patterns
+- applied anti-agent patterns
 - task descriptions
 - number of runs per task
 - agent systems evaluated
@@ -168,7 +168,7 @@ A transformed repository is less interesting when it shows:
 
 ## 10. Common failure modes
 
-Poor repository friction experiments often fail in one of these ways:
+Poor anti-agent repository experiments often fail in one of these ways:
 
 ### Failure mode A: General confusion
 The transformation simply makes the repository messy.
@@ -177,7 +177,7 @@ The transformation simply makes the repository messy.
 The patterns mostly burden maintainers and newcomers rather than automated tools.
 
 ### Failure mode C: Silent breakage
-The repository no longer functions cleanly, so the results measure damage rather than friction.
+The repository no longer functions cleanly, so the results measure damage rather than resistance.
 
 ### Failure mode D: Ambiguous causality
 The study cannot determine which pattern caused the effect.

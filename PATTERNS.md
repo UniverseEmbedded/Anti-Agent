@@ -1,11 +1,11 @@
-# Repository Friction Pattern Catalog
+# Anti-Agent Pattern Catalog
 
-This document lists repository design patterns that may increase the effort required for autonomous coding agents to correctly read, test, modify, or reason about a software project.
+This document lists anti-agent repository design patterns that may increase the effort required for autonomous coding agents to correctly read, test, modify, or reason about a software project.
 
 These patterns are described at a conceptual level only.
 
 The goal is not total defeat of automation.
-The goal is to study **cost, uncertainty, and workflow overhead**.
+The goal is to study **execution cost, uncertainty, and workflow overhead**.
 
 ---
 
@@ -271,7 +271,7 @@ Scope qualification reduces the reliability of that shortcut.
 
 - more scope checking
 - more fallback to broader validation
-- higher maintenance cost for autonomous tools
+- higher execution cost for autonomous tools
 
 ### Human risk
 
@@ -337,6 +337,6 @@ A good experiment is not:
 
 A more useful experiment is:
 
-> "Which repository design patterns reliably increase agent maintenance cost without causing proportional damage to human maintainability?"
+> "Which anti-agent repository design patterns reliably increase agent execution cost without causing proportional damage to human maintainability?"
 
 That is the frame this project adopts.
